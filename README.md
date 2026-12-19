@@ -6,7 +6,7 @@ I'm a surveying engineer and geospatial developer in Riyadh. I measure the groun
 
 Registered surveying engineer with the Saudi Council of Engineers, PMP certified, and currently completing Microsoft's .NET full-stack developer certificate.
 
-**Portfolio:** [wadaln3ma.github.io](https://wadaln3ma.github.io)
+**Portfolio:** [wadaln3ma.github.io](https://wadaln3ma.github.io), where you run a real survey to see my work.
 
 ## What I work with
 
@@ -21,10 +21,11 @@ Registered surveying engineer with the Saudi Council of Engineers, PMP certified
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Surveying Manager](https://github.com/wadaln3ma/Surveying-Manager) | Manages survey jobs, crews and field observations | React, Node.js |
-| [ADS-B Flight Watch](https://github.com/wadaln3ma/plane-notify) | Monitors aircraft ADS-B feeds and alerts when flights enter a defined area | Python |
+| [Traverse](https://github.com/wadaln3ma/traverse) · [**open the app**](https://wadaln3ma.github.io/traverse/) | Offline surveying calculator: traverse adjustment by compass, transit or least squares with error ellipses, COGO, areas, and Saudi and German coordinate systems. Tested against PROJ to the millimetre. | TypeScript, React, proj4js, Vitest |
+| [Phone Share](https://github.com/wadaln3ma/Phone-Share) · [PyPI](https://pypi.org/project/phone-share/) | Turns an Android phone into a private web server so an iPhone can browse, stream and download its files over Wi-Fi. One file, no dependencies, tested on Linux and macOS. | Python, GitHub Actions |
+| [Surveying Manager](https://github.com/wadaln3ma/Surveying-Manager) | Manages survey jobs, crews and field observations behind a documented, tested API | React, Node.js, Swagger |
 
-**Now building:** TerraTrack, a real-time fleet tracking dashboard with ASP.NET Core, SignalR, PostGIS and MapLibre.
+**Now building:** [TerraTrack](https://github.com/wadaln3ma/terratrack), live fleet tracking with ASP.NET Core, SignalR, PostGIS and MapLibre.
 
 ## Credentials
 
